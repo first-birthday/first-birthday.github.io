@@ -81,7 +81,7 @@ const CONFIG = {
   bouquet: {
     title: "Pick your flowers",
     note: "tap seven or all, everything's yours",
-    count: 17,
+    count: 24,
     done: "A whole bouquet and still not enough for you.",
     doneSub: "Real ones are coming. These ones never wilt."
   },
@@ -1258,7 +1258,7 @@ setInterval(showNear,1500);
 (function bouquet(){
   const B=CONFIG.bouquet, need=Math.max(3,B.count||7);
   const garden=$('#garden'), bunch=$('#bunch');
-  const total=need+5;
+  const total=need;
   let html='';
   for(let i=0;i<total;i++)
     html+=`<button class="pickf" aria-label="pick a flower"><div style="--sw:${rf(2.4,4.6).toFixed(1)}s">${flowerSVG()}</div></button>`;
