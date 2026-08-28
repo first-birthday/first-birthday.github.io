@@ -16,17 +16,19 @@
 const CONFIG = {
 
   // 1. THE LOCK ─────────────────────────────────────────────────
-  passcode: "123456",              // any length, digits only. The dots adjust automatically.
-  hint: "The day we met — DDMMYY", // shown after 3 wrong attempts
+  passcode: "140925",              // any length, digits only. The dots adjust automatically.
+  hint: "The day we met - DDMMYY", // shown after 3 wrong attempts
 
   // 2. THE REVEAL ───────────────────────────────────────────────
   hero: {
-    eyebrow: "for you, and only you",
+    eyebrow: "for you and only you",
     title: "Happy Birthday",
-    name: "Aanya",                 // her name — appears in huge type
+    name: "Baby Chulo",                 // her name — appears in huge type
     lines: [
-      "You are the best thing that has happened to me,",
-      "and today the whole world gets to celebrate you."
+      "You are the best thing that has happened to me",
+      "and today the whole world gets to celebrate you,",
+       "but I don't care about that,",
+       "I get to celebrate your first birthday together."
     ]
   },
 
@@ -35,9 +37,9 @@ const CONFIG = {
   photos: [
     { src: "photos/1.jpg", caption: "the first one" },
     { src: "photos/2.jpg", caption: "that evening" },
-    { src: "photos/3.jpg", caption: "you, laughing" },
-    { src: "photos/4.jpg", caption: "our place" },
-    { src: "photos/5.jpg", caption: "no reason" },
+    { src: "photos/3.jpg", caption: "my baby" },
+    { src: "photos/4.jpg", caption: "first month" },
+    { src: "photos/5.jpg", caption: "christmas gift" },
     { src: "photos/6.jpg", caption: "my favourite" }
   ],
   photosTitle: "A few frames I keep going back to",
@@ -45,8 +47,8 @@ const CONFIG = {
   // 4. OUR STORY, IN MOMENTS ────────────────────────────────────
   timelineTitle: "Us, so far",
   timeline: [
-    { when: "the beginning", what: "The day we met",      text: "I remember what you were wearing. I remember everything." },
-    { when: "somewhere in between", what: "Our first trip", text: "Bad weather, wrong turns, and still the best days of that year." },
+    { when: "the beginning", what: "The day we met",      text: "I remember how happy we were. I remember everything." },
+    { when: "somewhere in between", what: "Our first trip", text: "First flight, excitement, sneaky stuff and the best trip together yet." },
     { when: "later", what: "The ordinary evening",         text: "Nothing happened. That was the point. I knew then." },
     { when: "today", what: "Your birthday",                text: "And I get to be the one making you something silly and enormous." }
   ],
@@ -54,25 +56,23 @@ const CONFIG = {
   // 5. TAP-TO-OPEN CARDS ────────────────────────────────────────
   reasonsTitle: "Things I love about you",
   reasons: [
-    "The way you laugh before you finish the joke.",
-    "How you remember the smallest things I say.",
+    "The way you giggle with your baby teeth.",
+    "How you care for me like a mother.",
     "You make ordinary days feel like plans.",
-    "Your handwriting. All of it.",
-    "The way you say my name when you're sleepy.",
-    "You are kind to people who can do nothing for you.",
+    "Your voice. All of it.",
+    "The way you call me out when you're sleepy.",
     "How you dance when you think no one is watching.",
-    "You listen like it matters. Because it does.",
-    "The way your eyes go small when you smile.",
+    "The way your eyes look at me.",
     "You make me want to be better, quietly.",
-    "Your hugs. Especially the long ones.",
+    "Your expessions. Especially the goofy ones.",
     "Everything. Honestly, everything."
   ],
 
   // 6. THE CAKE ─────────────────────────────────────────────────
   cake: {
     title: "Now the important part",
-    prompt: "tap the flames to blow them out",
-    candles: 5,                    // 1 to 8 looks best
+    prompt: "Make a Wish and tap the flame to blow them out",
+    candles: 1,                    // 1 to 8 looks best
     wish: "Wish made. I'm making the same one.",
     sub: "May every single thing you quietly hope for arrive loudly."
   },
@@ -80,9 +80,9 @@ const CONFIG = {
   // 7. BUILD A BOUQUET ──────────────────────────────────────────
   bouquet: {
     title: "Pick your flowers",
-    note: "tap seven — they're all yours",
-    count: 7,
-    done: "A whole bouquet, and still not enough for you.",
+    note: "tap seven or all, everything's yours",
+    count: 12,
+    done: "A whole bouquet and still not enough for you.",
     doneSub: "Real ones are coming. These ones never wilt."
   },
 
@@ -103,14 +103,14 @@ const CONFIG = {
       "Happy birthday. Here's to every single one after this."
     ],
     signoff: "Always yours,",
-    from: "— Me"
+    from: "- Me"
   },
 
   // 10. THE LAST SURPRISE ───────────────────────────────────────
   finale: {
     button: "One more thing",
     message: "I love you.",
-    ps: "Now come here.",
+    ps: "pss I have a surprise for you tomorrow, something really small, don't expect much.",
     again: "do that again"
   },
 
